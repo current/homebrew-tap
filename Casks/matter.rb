@@ -1,6 +1,6 @@
 cask "matter" do
-  version "0.1.18-nightly.20261223.668315"
-  sha256 "379d05045759fd7e6dd6ab9a027a08c8cfba64cbd224951602952deabdbb4815"
+  version "0.1.18-nightly.20261223.668316"
+  sha256 "6ccab4ebe029e1dd3b1eed21036c6ac906edded02d55110497e4ae6caab66af9"
 
   url "https://github.com/current/matter/releases/download/v#{version}/Matter-#{version}-arm64.zip"
   name "Matter"
